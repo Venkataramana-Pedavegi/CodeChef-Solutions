@@ -1,0 +1,1 @@
+The JDBC API provides standard classes and interfaces for performing database operations. The JDBC driver connects the JDBC API to a specific database and translates JDBC calls into commands the database can understand.
