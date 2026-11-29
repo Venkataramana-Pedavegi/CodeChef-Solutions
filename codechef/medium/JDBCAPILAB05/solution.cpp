@@ -1,0 +1,1 @@
+A batch update groups multiple SQL operations for execution together. addBatch() adds operations to the batch, while executeBatch() executes them and returns an array containing the result of each operation.
