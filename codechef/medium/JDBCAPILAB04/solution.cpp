@@ -1,0 +1,1 @@
+setAutoCommit(false) prevents each SQL statement from being committed separately. It allows related operations to be completed as one transaction, where commit() saves all changes and rollback() cancels them if an error occurs.
