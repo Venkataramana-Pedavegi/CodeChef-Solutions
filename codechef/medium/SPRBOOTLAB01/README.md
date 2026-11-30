@@ -61,7 +61,7 @@ When you run the project, your terminal or console should successfully boot up a
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-29T15:27:35.822Z  
+**Submitted:** 2026-11-30T16:15:30.265Z  
 
 ```cpp
 spring.application.name=campus-portal
