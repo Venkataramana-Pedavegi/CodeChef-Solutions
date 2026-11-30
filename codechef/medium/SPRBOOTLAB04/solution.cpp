@@ -1,0 +1,9 @@
+server.port=8080
+spring.main.web-application-type=servlet
+
+spring.datasource.url=jdbc:h2:mem:studentdb
+spring.datasource.driver-class-name=org.h2.Driver
+spring.datasource.username=sa
+spring.datasource.password=
+
+spring.jpa.hibernate.ddl-auto=update
