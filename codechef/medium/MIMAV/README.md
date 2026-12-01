@@ -75,7 +75,7 @@ The largest used integer is $3$, which is the minimum possible.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-01T06:12:07.503Z  
+**Submitted:** 2026-12-01T06:13:50.788Z  
 
 ```java
 import java.io.InputStream;
