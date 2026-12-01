@@ -75,13 +75,13 @@ The largest used integer is $3$, which is the minimum possible.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-11T14:10:33.654Z  
+**Submitted:** 2026-12-01T06:12:07.503Z  
 
 ```java
 import java.io.InputStream;
 import java.io.IOException;
 
-class Codechef {
+public class Main {
     static long gcd(long a, long b) {
         while (b != 0) {
             long temp = b;
@@ -93,8 +93,9 @@ class Codechef {
 
     public static void main(String[] args) {
         FastScanner sc = new FastScanner(System.in);
-        String token = sc.next();
-        if (token != null) {
+        while (true) {
+            String token = sc.next();
+            if (token == null) break;
             long D1 = Long.parseLong(token);
             long D2 = sc.nextLong();
             long C1 = sc.nextLong();
