@@ -2,7 +2,7 @@
 
 # 🧠 Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-994-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-998-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-3_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-12--12--2026-green?style=for-the-badge)
 
@@ -16,10 +16,10 @@
 
 | Difficulty | Solved |
 |:---:|:---:|
-| 🟢 Easy | **217** |
+| 🟢 Easy | **221** |
 | 🟡 Medium | **734** |
 | 🔴 Hard | **13** |
-| **Total** | **994** |
+| **Total** | **998** |
 
 ## 🛠️ Languages
 
@@ -27,7 +27,7 @@
 |:---:|:---:|
 | Java | **599** |
 | C++ | **388** |
-| Python | **5** |
+| Python | **9** |
 | default | **2** |
 
 ## 📂 Repository Structure
