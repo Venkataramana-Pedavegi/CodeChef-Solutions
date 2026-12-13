@@ -22,7 +22,7 @@ class Codechef; {
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T15:21:40.016Z  
+**Submitted:** 2026-12-13T15:21:42.531Z  
 
 ```cpp
 class Codechef {
