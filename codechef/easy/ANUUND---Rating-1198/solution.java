@@ -1,63 +1,35 @@
 import java.util.*;
-import java.lang.*;
-import java.io.*;
 
-class Codechef
-{
-	public static void main (String[] args) throws java.lang.Exception
-	{
-		 Scanner sc = new Scanner(System.in);
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
 
         int T = sc.nextInt();
 
-        while (T-- > 0)
-        {
-            int n = sc.nextInt();
+        while (T-- > 0) {
+            int N = sc.nextInt();
 
-            HashMap<Integer, Integer> map = new HashMap<>();
+            int[] A = new int[N];
 
-            // Store frequency
-            for (int i = 0; i < n; i++)
-            {
-                int x = sc.nextInt();
-                map.put(x, map.getOrDefault(x, 0) + 1);
+            for (int i = 0; i < N; i++) {
+                A[i] = sc.nextInt();
             }
 
-            // Get all elements
-            ArrayList<Integer> list = new ArrayList<>();
+            Arrays.sort(A);
 
-            for (Map.Entry<Integer, Integer> entry : map.entrySet())
-            {
-                int value = entry.getKey();
-                int frequency = entry.getValue();
-
-                for (int i = 0; i < frequency; i++)
-                {
-                    list.add(value);
-                }
+            for (int i = 1; i < N - 1; i += 2) {
+                int temp = A[i];
+                A[i] = A[i + 1];
+                A[i + 1] = temp;
             }
 
-            // Sort the elements
-            Collections.sort(list);
-
-            // Swap adjacent elements
-            for (int i = 1; i < n - 1; i += 2)
-            {
-                int temp = list.get(i);
-                list.set(i, list.get(i + 1));
-                list.set(i + 1, temp);
-            }
-
-            // Print
-            for (int x : list)
-            {
-                System.out.print(x + " ");
+            for (int i = 0; i < N; i++) {
+                System.out.print(A[i] + " ");
             }
 
             System.out.println();
         }
 
         sc.close();
-
-	}
+    }
 }
