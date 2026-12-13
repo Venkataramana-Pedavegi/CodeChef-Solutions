@@ -16,7 +16,7 @@
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-09-12T14:26:24.168Z  
+**Submitted:** 2026-12-13T15:16:47.347Z  
 
 ```java
 class Codechef {
