@@ -61,52 +61,54 @@ which has trace equal to $6 + 7 = 13$. (This submatrix is obtained for $r=2, c=1
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-09-16T06:30:20.995Z  
+**Submitted:** 2026-12-13T15:08:05.367Z  
 
 ```java
 import java.util.*;
-import java.lang.*;
-import java.io.*;
 
-class Codechef
-{
-	public static void main (String[] args) throws java.lang.Exception
-	{
-		Scanner sc = new Scanner(System.in);
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
 
         int T = sc.nextInt();
 
-        while (T-- > 0)
-        {
-            int n = sc.nextInt();
+        while (T-- > 0) {
+            int N = sc.nextInt();
+            int[][] A = new int[N][N];
 
-            HashMap<Integer, Integer> map = new HashMap<>();
-
-            for (int i = 0; i < n; i++)
-            {
-                for (int j = 0; j < n; j++)
-                {
-                    int value = sc.nextInt();
-
-                    int key = i - j;
-
-                    map.put(key, map.getOrDefault(key, 0) + value);
+            for (int i = 0; i < N; i++) {
+                for (int j = 0; j < N; j++) {
+                    A[i][j] = sc.nextInt();
                 }
             }
 
-            int maxTrace = 0;
+            long ans = Long.MIN_VALUE;
 
-            for (int sum : map.values())
-            {
-                maxTrace = Math.max(maxTrace, sum);
+            // Diagonals starting from the first row
+            for (int col = 0; col < N; col++) {
+                long sum = 0;
+
+                for (int i = 0, j = col; i < N && j < N; i++, j++) {
+                    sum = Math.max((long) A[i][j], sum + A[i][j]);
+                    ans = Math.max(ans, sum);
+                }
             }
 
-            System.out.println(maxTrace);
+            // Diagonals starting from the first column
+            for (int row = 1; row < N; row++) {
+                long sum = 0;
+
+                for (int i = row, j = 0; i < N && j < N; i++, j++) {
+                    sum = Math.max((long) A[i][j], sum + A[i][j]);
+                    ans = Math.max(ans, sum);
+                }
+            }
+
+            System.out.println(ans);
         }
 
         sc.close();
-
-	}
+    }
 }
 
 ```
