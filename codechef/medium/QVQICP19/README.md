@@ -41,7 +41,7 @@ Which syntax is used to write a Javadoc comment in Java?
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T15:28:16.501Z  
+**Submitted:** 2026-12-13T15:28:27.409Z  
 
 ```cpp
 class Codechef {
