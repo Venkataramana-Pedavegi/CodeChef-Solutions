@@ -20,7 +20,6 @@ public class Solution {
             }
             freq[rIdx]++;
 
-            // Shrink window until it has at most k distinct characters
             while (distinct > k) {
                 int lIdx = str.charAt(left) - 'a';
                 freq[lIdx]--;
@@ -30,7 +29,6 @@ public class Solution {
                 left++;
             }
 
-            // All substrings ending at 'right' and starting between 'left' and 'right' are valid
             count += (right - left + 1);
         }
 
