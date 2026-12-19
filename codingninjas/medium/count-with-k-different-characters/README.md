@@ -1,4 +1,4 @@
-# Count With K Different Characters
+# LCA of three Nodes
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
@@ -73,7 +73,7 @@ Time Limit: 1 second
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-19T15:47:52.558Z  
+**Submitted:** 2026-12-19T15:49:19.837Z  
 
 ```java
 public class Solution {
@@ -98,7 +98,6 @@ public class Solution {
             }
             freq[rIdx]++;
 
-            // Shrink window until it has at most k distinct characters
             while (distinct > k) {
                 int lIdx = str.charAt(left) - 'a';
                 freq[lIdx]--;
@@ -108,7 +107,6 @@ public class Solution {
                 left++;
             }
 
-            // All substrings ending at 'right' and starting between 'left' and 'right' are valid
             count += (right - left + 1);
         }
 
