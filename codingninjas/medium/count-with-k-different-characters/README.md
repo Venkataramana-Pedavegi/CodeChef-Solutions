@@ -6,7 +6,7 @@
 
 # Count With K Different Characters
 Moderate
-0/80
+80/80
 Average time to solve is 15m
 Contributed by
 Yash
@@ -73,7 +73,7 @@ Time Limit: 1 second
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-19T15:43:28.581Z  
+**Submitted:** 2026-12-19T15:47:52.558Z  
 
 ```java
 public class Solution {
