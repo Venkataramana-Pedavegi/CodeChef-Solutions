@@ -45,9 +45,9 @@ The longest substring without repeating characters is "abc", which has a length 
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.15 s  
+**Runtime:** 0.14 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-19T15:51:31.123Z  
+**Submitted:** 2026-12-23T16:58:13.019Z  
 
 ```java
 import java.util.*;
