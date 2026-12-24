@@ -50,9 +50,9 @@ The subarray with the minimum sum of size 2 is [1, 2], and the sum is 3.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.62 s  
+**Runtime:** 0.50 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-24T05:31:17.016Z  
+**Submitted:** 2026-12-24T05:37:16.736Z  
 
 ```java
 import java.util.Scanner;
@@ -61,15 +61,12 @@ public class Main {
     public static long findMinSumSubarray(int n, int k, int[] arr) {
         long current_sum = 0;
         
-        // Calculate the sum of the first window of size k
         for (int i = 0; i < k; i++) {
             current_sum += arr[i];
         }
         long min_sum = current_sum;
 
-        // Slide the window across the rest of the array
         for (int i = k; i < n; i++) {
-            // Add the new element and remove the first element of the previous window
             current_sum += arr[i] - arr[i - k];
             if (current_sum < min_sum) {
                 min_sum = current_sum;
