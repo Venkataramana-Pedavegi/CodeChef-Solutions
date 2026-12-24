@@ -46,9 +46,9 @@ The subarray {9, 9, 5} has the maximum sum.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.45 s  
+**Runtime:** 0.37 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-24T05:30:21.322Z  
+**Submitted:** 2026-12-24T05:35:46.724Z  
 
 ```java
 import java.util.*;
@@ -71,7 +71,6 @@ class Codechef
             arr[i] = sc.nextLong();
         }
 
-        // First window
         long sum = 0;
 
         for (int i = 0; i < K; i++)
@@ -81,7 +80,6 @@ class Codechef
 
         long max = sum;
 
-        // Sliding window
         for (int i = K; i < N; i++)
         {
             sum = sum + arr[i] - arr[i - K];
