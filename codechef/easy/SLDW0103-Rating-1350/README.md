@@ -68,9 +68,9 @@ abcccdefg
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.19 s  
+**Runtime:** 0.20 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-24T05:33:27.925Z  
+**Submitted:** 2026-12-24T05:38:51.524Z  
 
 ```java
 import java.util.HashMap;
