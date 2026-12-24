@@ -52,7 +52,7 @@ He can impress 4+8=12 girls if he runs at his best speed between the 2nd and the
 **Language:** Java  
 **Runtime:** 0.03 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-24T05:28:51.544Z  
+**Submitted:** 2026-12-24T05:34:32.053Z  
 
 ```java
 import java.io.BufferedReader;
@@ -80,18 +80,14 @@ class Codechef {
 
             int sum = 0;
 
-            // Sum of the first K elements (First Window)
             for (int i = 0; i < K; i++) {
                 sum += arr[i];
             }
 
             int max = sum;
 
-            // Sliding Window Technique
             for (int i = K; i < N; i++) {
-                // Add the new element entering the window from the right
                 sum += arr[i];
-                // Remove the old element leaving the window from the left
                 sum -= arr[i - K];
 
                 if (sum > max) {
