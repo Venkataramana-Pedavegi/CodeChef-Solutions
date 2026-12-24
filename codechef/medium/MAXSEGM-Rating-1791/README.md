@@ -47,9 +47,9 @@ The range [2, 4] is an *unique* range because (1, 2, 0) has no duplicates. Its *
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.60 s  
+**Runtime:** 0.64 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-24T05:48:55.118Z  
+**Submitted:** 2026-12-24T05:56:15.866Z  
 
 ```java
 import java.io.BufferedReader;
