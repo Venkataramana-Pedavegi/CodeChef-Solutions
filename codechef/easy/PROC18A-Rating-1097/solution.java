@@ -23,18 +23,14 @@ class Codechef {
 
             int sum = 0;
 
-            // Sum of the first K elements (First Window)
             for (int i = 0; i < K; i++) {
                 sum += arr[i];
             }
 
             int max = sum;
 
-            // Sliding Window Technique
             for (int i = K; i < N; i++) {
-                // Add the new element entering the window from the right
                 sum += arr[i];
-                // Remove the old element leaving the window from the left
                 sum -= arr[i - K];
 
                 if (sum > max) {
