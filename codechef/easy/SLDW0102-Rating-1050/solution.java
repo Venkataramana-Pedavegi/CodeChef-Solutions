@@ -18,7 +18,6 @@ class Codechef
             arr[i] = sc.nextLong();
         }
 
-        // First window
         long sum = 0;
 
         for (int i = 0; i < K; i++)
@@ -28,7 +27,6 @@ class Codechef
 
         long max = sum;
 
-        // Sliding window
         for (int i = K; i < N; i++)
         {
             sum = sum + arr[i] - arr[i - K];
