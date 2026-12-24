@@ -51,8 +51,8 @@ Since not every customer received the correct change, the answer is false.
 
 **Language:** Java  
 **Runtime:** 2 ms (beats 98.86%)  
-**Memory:** 72.3 MB (beats 7.22%)  
-**Submitted:** 2026-12-24T09:22:20.663Z  
+**Memory:** 72 MB (beats 43.02%)  
+**Submitted:** 2026-12-24T09:24:52.036Z  
 
 ```java
 class Solution {
