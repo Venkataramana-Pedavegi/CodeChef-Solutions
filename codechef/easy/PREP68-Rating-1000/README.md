@@ -66,9 +66,9 @@ Output
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.59 s  
+**Runtime:** 0.60 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-25T06:02:48.943Z  
+**Submitted:** 2026-12-25T06:19:54.579Z  
 
 ```java
 public static int hasPairWithDifference(int[] A, int N, int B) {
