@@ -62,9 +62,9 @@ Output
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.22 s  
+**Runtime:** 0.24 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-25T06:01:51.300Z  
+**Submitted:** 2026-12-25T06:19:38.029Z  
 
 ```java
 import java.util.*;
